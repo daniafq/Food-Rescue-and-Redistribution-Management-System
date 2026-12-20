@@ -122,7 +122,8 @@ Reproducibility: scripts run on a clean database.
 
 ## 8. Use Cases
 
-### Use case diagram
+<img width="940" height="784" alt="image" src="https://github.com/user-attachments/assets/b5b80ff8-5eb8-4baa-a32f-441956c2340c" />
+
 
 #### **Post donation. Actor: donor. Precondition: the donor is approved.**
 **Main flow:** the donor adds a donation with one or more items; the system checks expiry and quantity, saves the items as Available and logs it.
@@ -195,6 +196,7 @@ Constraints: one DBMS (MySQL), two people, weekly deadlines, and a limited sampl
 | FR-25, FR-26, FR-27   | Organization, Donation_Item, Claim_Item, Volunteer, Delivery   | Report queries   |
 
 ## 11. Supporting Artifacts
+<img width="940" height="435" alt="image" src="https://github.com/user-attachments/assets/c3f70984-62b6-4f7d-a1bd-1a604eba0589" />
 
 ### Project plan
 Figure 2: Project plan (Gantt chart)
