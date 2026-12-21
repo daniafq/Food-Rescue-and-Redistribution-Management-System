@@ -281,10 +281,6 @@ Based on the functional dependencies identified for this design, the determinant
 
 | **Value or design choice** | **Decision and justification** |
 | --- | --- |
-| Organization address | Stored as street and city, not as one composite address field. This follows Phase 3 and keeps components separately usable. |
-| Donation_Item.item_id plus UNIQUE(donation_id, line_no) | A surrogate key is retained for convenient foreign-key references, while the unique pair preserves the weak entity's identifying rule. This is not a denormalized copy of data. |
-| time_remaining and is_urgent | Not stored. Calculated from expiry_datetime and current time so values do not become stale. |
-| remaining_qty | Not stored. Calculated from approved quantity minus quantities reserved by active claims, as described in Phase 3. |
 | Inspection result | Not stored. Derived from approved_qty and rejected_qty. |
 | Donation overall status | Not stored. Derived from the statuses of its Donation_Item rows. |
 | Shortfall | Not stored. Calculated from claimed_qty and received_qty for each Claim_Item. |
